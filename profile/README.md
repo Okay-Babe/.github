@@ -51,6 +51,6 @@
 
 <p><img src="https://raw.githubusercontent.com/Okay-Babe/.github/main/profile/assets/babe-walk-light.webp" width="160" alt="lulu, the okaybabe mascot"><br><sub>this is lulu.</sub></p>
 
-<sub><a href="https://okaybabe.com">okaybabe.com</a> · Austin, TX · (512) 612-9400 · hello@okaybabe.com · @heyokaybabe</sub>
+<sub><a href="https://okaybabe.com">okaybabe.com</a> · Austin, TX · (512) 612-9400 · hello@okaybabe.com · @thisisokaybabe</sub>
 
 </div>
